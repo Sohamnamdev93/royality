@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Author Royalty Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Author Royalty Dashboard</h1>
+
+    <section>
+        <h2>All Authors</h2>
+        <button onclick="loadAuthors()">Load Authors</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Total Earnings (₹)</th>
+                    <th>Current Balance (₹)</th>
+                </tr>
+            </thead>
+            <tbody id="authorsTable"></tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Author Details</h2>
+        <input type="number" id="authorIdInput" placeholder="Enter Author ID">
+        <button onclick="loadAuthorDetails()">Get Details</button>
+
+        <pre id="authorDetails"></pre>
+    </section>
+
+    <section>
+        <h2>Create Withdrawal</h2>
+        <input type="number" id="withdrawAuthorId" placeholder="Author ID">
+        <input type="number" id="withdrawAmount" placeholder="Amount">
+        <button onclick="createWithdrawal()">Withdraw</button>
+
+        <pre id="withdrawResult"></pre>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
